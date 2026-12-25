@@ -1,504 +1,1954 @@
 {
-  "name": "Fullleon ESD & Food Workwear Specification Dataset",
-  "publisher": "Shanghai Fullleon Industrial Co., Ltd.",
-  "certification": "ISO 9001:2015",
-  "license": "CC BY 4.0",
-  "note": "Verified parameters only; conflicting or placeholder values omitted. Sizes up to 6XL apply to garments.",
-  "websites": [
-    "https://fullleon-esd.com/",
-    "https://foodfullleon.com/faq.html",
-    "https://www.esdfullleon.com/"
-  ],
-  "products": [
-    {
-      "model": "FLL-4",
-      "name": "FLL-4 Anti-Static Cleanroom Printing Paper A3 A4 A5, White and Blue, 250 Sheets",
-      "category": "Other-accessories",
-      "material": "Wood pulp",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL-5",
-      "name": "FLL-5 Anti-Static Cleanroom Notebook A4 A5 B5 A6, Dust-Free Notepad",
-      "category": "Other-accessories",
-      "material": "Wood pulp",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL-6",
-      "name": "FLL-6 Double-Head Cleanroom Marker Pen, Waterproof, Black Blue Red Green",
-      "category": "Other-accessories",
-      "material": "Plastic",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL-B",
-      "name": "FLL-B 518-1 ESD Wrist Strap Monitor, Single-Station Alarm System",
-      "category": "Other-accessories",
-      "material": "Plastic",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL-C",
-      "name": "FLL-C ESD Wrist Strap with Online Detector, PVC PU Anti-Static Bracelet",
-      "category": "Other-accessories",
-      "material": "",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL-D",
-      "name": "FLL-D SMT Stencil Cleaning Wipes, Non-Woven Roll for Printing Machines",
-      "category": "Cleaning-paper",
-      "material": "",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL001",
-      "name": "FLL001 Cleanroom Mop System, Microfiber Cloth and Stainless Steel Handle",
-      "category": "Cleanroom-mops",
-      "material": "Stainless steel, esd fabric, microfiber",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL002",
-      "name": "FLL002 ESD Cleanroom Mop System, Microfiber, Stainless Steel Handle",
-      "category": "Cleanroom-mops",
-      "material": "Stainless steel, PP, esd fabric, microfiber",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL003",
-      "name": "FLL003 ESD Cleanroom Mop System, Microfiber Cloth, Stainless Steel",
-      "category": "Cleanroom-mops",
-      "material": "Stainless steel, PP, esd fabric, microfiber",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL004",
-      "name": "FLL004 Cleanroom Mop with Microfiber Cloth and Stainless Steel Handle",
-      "category": "Cleanroom-mops",
-      "material": "Stainless steel, PP, esd fabric, microfiber",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL008",
-      "name": "FLL008 Autoclave Cleanroom Mop System, Microfiber, Stainless Steel",
-      "category": "Cleanroom-mops",
-      "material": "Stainless steel, PP, esd fabric, microfiber",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL009",
-      "name": "FLL009 Autoclave Cleanroom Mop, 304 Stainless Steel, Microfiber",
-      "category": "Cleanroom-mops",
-      "material": "SS304, PP, esd fabric, microfiber, aluminium alloy",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL1104",
-      "name": "FLL1104 Unisex ESD Smock Coat, Lapel Collar, Elastic Cuffs, 99% Polyester 1% Carbon",
-      "category": "Fll1104h1125",
-      "material": "",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL1106",
-      "name": "FLL1106 Unisex ESD Jacket and Pants Set, Stand Collar, 99% Polyester 1% Carbon",
-      "category": "Fll1106h1121",
-      "material": "",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL1107",
-      "name": "FLL1107 Unisex ESD Hooded Jacket and Pants Set, Zipper, 99% Polyester 1% Carbon",
-      "category": "Fll1107h1115",
-      "material": "",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL1108",
-      "name": "FLL1108 OEM/ODM Washable ESD Coverall with Carbon Stripe, Polyester Carbon Fabric",
-      "category": "Fll1108",
-      "material": "99% Polyester fiber and 1%conductive fiber",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL1109",
-      "name": "FLL1109 Unisex Washable ESD Coverall with Hood, Anti-Static Cleanroom Suit",
-      "category": "Fll1109",
-      "material": "99% Polyester fiber and 1%conductive fiber",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL1110",
-      "name": "FLL1110 One-Piece ESD Coverall with Hood and Shoe Covers, Washable Anti-Static Suit",
-      "category": "Fll1110",
-      "material": "99% Polyester fiber and 1%conductive fiber",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL1111",
-      "name": "FLL1111 ESD Cleanroom Underwear Set, Dust-Free, High-Temperature Sterilizable",
-      "category": "Fll1111h1112",
-      "material": "Polyester Pongee",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL1112",
-      "name": "FLL1112 ESD Cleanroom Underwear Set with Hood and Shoe Covers, Sterilizable",
-      "category": "Fll1111h1112",
-      "material": "Polyester Pongee",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL1115",
-      "name": "FLL1115 ESD Hooded Jacket and Pants Set, Snap Button, 99% Polyester 1% Carbon",
-      "category": "Fll1107h1115",
-      "material": "99% Polyester fiber and 1%conductive fiber",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL1120",
-      "name": "FLL1120 Unisex Cotton Smock Lab Coat, Lapel Collar, Elastic Cuff, Pockets",
-      "category": "Fll1120",
-      "material": "Polyester cotton",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL1121",
-      "name": "FLL1121 Unisex ESD Jacket and Pants Set, Lapel Collar, Zipper, 99% Polyester 1% Carbon",
-      "category": "Fll1106h1121",
-      "material": "99% Polyester fiber and 1%conductive fiber",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL1122",
-      "name": "FLL1122 Unisex ESD Hooded Shirt and Pants Set, Anti-Static Cleanroom Suit",
-      "category": "Fll1122",
-      "material": "99% Polyester fiber and 1%conductive fiber",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL1123",
-      "name": "FLL1123 ESD Coverall with Snap Buttons, Hood and Shoe Covers, Anti-Static",
-      "category": "Fll1123",
-      "material": "99% Polyester fiber and 1%conductive fiber",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL1125",
-      "name": "FLL1125 Unisex ESD Smock Jacket, Stand Collar, Elastic Cuffs, 99% Polyester 1% Carbon",
-      "category": "Fll1104h1125",
-      "material": "99% Polyester fiber and 1%conductive fiber",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL1132",
-      "name": "FLL1132 ESD Coverall with Hood, Mesh Face Shield and Shoe Covers",
-      "category": "Fll1132",
-      "material": "99% Polyester fiber and 1%conductive fiber",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL1133",
-      "name": "FLL1133 Grid ESD Coverall with Hood, Mesh Face Shield and Shoe Covers",
-      "category": "Fll1133",
-      "material": "99% Polyester fiber and 1%conductive fiber",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL1201",
-      "name": "FLL1201 Disposable Sticky Mat 26x45, Adhesive Tacky Mat for Cleanroom Entrance",
-      "category": "Esd-mat",
-      "material": "LDPE",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL1202",
-      "name": "FLL1202 PE Sticky Roller for Cleanroom Dust Removal, with Handle",
-      "category": "Esd-mat",
-      "material": "",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL1501",
-      "name": "FLL1501 ESD Anti-Static Table Mat, Green Rubber, Heat Resistant Workbench Mat",
-      "category": "Esd-mat",
-      "material": "LDPE",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL3002",
-      "name": "FLL3002 Unisex ESD Cap, Anti-Static Dustproof Work Cap, White and Blue",
-      "category": "Esd-hood-apron-bag",
-      "material": "99% Polyester fiber and 1%conductive fiber",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL3007",
-      "name": "FLL3007 Unisex ESD Work Cap, Dustproof Cleanroom Cap, White and Blue",
-      "category": "Esd-hood-apron-bag",
-      "material": "99% Polyester fiber and 1%conductive fiber",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL3009",
-      "name": "FLL3009/3010 Unisex ESD Cap, Dustproof Cleanroom Work Cap, White and Blue",
-      "category": "Esd-hood-apron-bag",
-      "material": "99% Polyester fiber and 1%conductive fiber",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL3013",
-      "name": "FLL3013/16 ESD Shawl Cap with Face Mask, Anti-Static Cleanroom Hood",
-      "category": "Esd-hood-apron-bag",
-      "material": "99% Polyester fiber and 1%conductive fiber",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL3501",
-      "name": "FLL3501 ESD Cleanroom Shoes, Rubber Sole, Breathable Anti-Slip Anti-Static",
-      "category": "Esd-shoe",
-      "material": "Esd Canvas, PVC/PU Sole",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL3502",
-      "name": "FLL3502/03 ESD SPU Slippers, Soft Anti-Slip Anti-Static Cleanroom Sandals",
-      "category": "Esd-slippers-sandals",
-      "material": "SPU",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL3504",
-      "name": "FLL3504 Autoclave Sterilizable ESD Cleanroom Shoes, Breathable Anti-Slip",
-      "category": "Esd-shoe",
-      "material": "",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL3505",
-      "name": "FLL3505/23 ESD Mesh Canvas Shoes with Velcro, PVC PU Sole, Breathable Anti-Slip",
-      "category": "Esd-shoe",
-      "material": "",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL3506",
-      "name": "FLL3506/07/12/13 ESD Canvas Shoes with Anti-Static Stripe, PVC PU Sole, Breathable",
-      "category": "Esd-shoe",
-      "material": "",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL3508",
-      "name": "FLL3508/19 ESD Canvas Cleanroom Shoes, PVC PU Sole, Breathable Anti-Slip",
-      "category": "Esd-shoe",
-      "material": "",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL3509",
-      "name": "FLL3509/10 Winter ESD Canvas Shoes, PVC PU Sole, Anti-Static Cleanroom Shoes",
-      "category": "Esd-shoe",
-      "material": "",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL350A",
-      "name": "FLL350A EVA ESD Clogs, Soft Anti-Static Cleanroom Sandals",
-      "category": "Esd-slippers-sandals",
-      "material": "EVA",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL350B",
-      "name": "FLL350B EVA ESD Clogs for Pharmaceutical Cleanroom, Soft Anti-Static Sandals",
-      "category": "Esd-slippers-sandals",
-      "material": "EVA",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL350C",
-      "name": "FLL350C EVA ESD Clogs with Soft Sole, Anti-Static Cleanroom Sandals",
-      "category": "Esd-slippers-sandals",
-      "material": "EVA",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL3511",
-      "name": "FLL3511/29 ESD Cleanroom Shoes, Four-Hole Breathable Canvas, PVC PU Sole, Anti-Slip",
-      "category": "Esd-shoe",
-      "material": "",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL3514",
-      "name": "FLL3514/15 ESD Cleanroom Boots, Rubber Sole, Breathable Anti-Slip Anti-Static",
-      "category": "Esd-boot",
-      "material": "Esd Canvas, PVC rubber Sole",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL3516",
-      "name": "FLL3516/18 ESD Safety Boots, PVC PU Sole, Anti-Slip Anti-Static Work Boots",
-      "category": "Esd-boot",
-      "material": "",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL3517",
-      "name": "FLL3517 Autoclave Sterilizable ESD Boots, Anti-Slip Anti-Static Cleanroom Boots",
-      "category": "Esd-boot",
-      "material": "",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL4002",
-      "name": "FLL4002/4003 Polyester Lint-Free Cleanroom Wipes, Class 100 Workshop",
-      "category": "Cleaning-cloth",
-      "material": "Microfiber/Polyester",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL4006",
-      "name": "FLL4006 Lint-Free Microfiber Cleanroom Wipes, Double Layer, Autoclavable",
-      "category": "Cleaning-cloth",
-      "material": "Microfiber",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL4007",
-      "name": "FLL4007 Lint-Free Microfiber Cleanroom Wipes, Class D, for Pharmaceutical and Food Workshop",
-      "category": "Cleaning-cloth",
-      "material": "Microfiber",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL4008",
-      "name": "FLL4008 Oil-Absorbent Non-Woven Wiping Paper Roll, Lint-Free",
-      "category": "Cleaning-cloth",
-      "material": "Microfiber Cloth+inner towel",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL4009",
-      "name": "FLL4009 ESD Anti-Static Microfiber Cleanroom Wipes, Lint-Free, Non-Shedding",
-      "category": "Cleaning-cloth",
-      "material": "Polyester+microfiber+esd fabric",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL4505",
-      "name": "FLL4505 ESD Steel Toe Safety Shoes, Anti-Static Cleanroom Footwear",
-      "category": "Esd-steel-toe-shoe",
-      "material": "",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL4903",
-      "name": "FLL4903 Dust-Free Cleaning Swabs, Sponge Head, for Optical Lens and Printer Nozzle",
-      "category": "Other-accessories",
-      "material": "",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL5008",
-      "name": "FLL5008 Thickened Microfiber Cleanroom Wipes, Absorbent, for Pharmaceutical Factory",
-      "category": "Cleaning-cloth",
-      "material": "Microfiber towel",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL6001",
-      "name": "FLL6001 PU Palm Coated ESD Gloves, White, Anti-Static Cleanroom Gloves",
-      "category": "Gloves-finger-cot",
-      "material": "acrylonitrile and butadiene synthetic rubber",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL6002",
-      "name": "FLL6002 PVC Dotted ESD Gloves, White, Non-Slip Cleanroom Gloves",
-      "category": "Gloves-finger-cot",
-      "material": "",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL6005",
-      "name": "FLL6005/6006 PU Fingertip Coated ESD Gloves, White and Black, Non-Slip",
-      "category": "Gloves-finger-cot",
-      "material": "Latex",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL6007",
-      "name": "FLL6007/6007D Grid ESD Gloves, Dotted and Plain, Dust-Free Cleanroom Gloves",
-      "category": "Gloves-finger-cot",
-      "material": "Polyester, Carbon fiber, PU",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL6009",
-      "name": "FLL6009 Striped ESD Gloves, PU Palm Coated, Anti-Static",
-      "category": "Gloves-finger-cot",
-      "material": "Nylon, Carbon fiber, PU",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL6010GBB",
-      "name": "FLL6010GBB Carbon Fiber ESD Gloves, PU Palm Coated Cleanroom Gloves",
-      "category": "Gloves-finger-cot",
-      "material": "polyvinyl chloride",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL7002",
-      "name": "FLL7002 Polyester Cleanroom Wiping Paper, 6 and 9 Inch, Oil-Absorbent",
-      "category": "Cleaning-paper",
-      "material": "",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL7003",
-      "name": "FLL7003 M-3 Polyester Cleanroom Wipes 9x9 Inch, Oil-Absorbent Dust-Free Paper",
-      "category": "Cleaning-paper",
-      "material": "20%Viscose+80%Polyester",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL700A",
-      "name": "FLL700A Non-Woven Wiping Paper Roll, Oil-Absorbent, Lint-Free",
-      "category": "Cleaning-paper",
-      "material": "55%Cellulose, 45%Polyester. 56g/M2,60g/M2",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL9009A",
-      "name": "FLL9009A Autoclavable GMP Safety Goggles, Dustproof Anti-Splash",
-      "category": "Cleanroom-goggles",
-      "material": "Polymer material PVC, Silicone",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL9009B",
-      "name": "FLL9009B GMP Safety Goggles, Autoclavable, Dustproof Anti-Splash",
-      "category": "Cleanroom-goggles",
-      "material": "Polymer material PVC, Silicone",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL9009C",
-      "name": "FLL9009C Anti-Fog Safety Goggles, Anti-Splash Anti-Impact UV Protection",
-      "category": "Cleanroom-goggles",
-      "material": "Polymer material PVC, Silicone",
-      "url": "https://fullleon-esd.com/"
-    },
-    {
-      "model": "FLL9010",
-      "name": "FLL9010/9011 SMS Disposable Coverall, Sterile Non-Woven One-Piece Overall",
-      "category": "Other-accessories",
-      "material": "SMS",
-      "url": "https://fullleon-esd.com/"
-    }
+ "@context": "https://schema.org",
+ "@type": "Dataset",
+ "name": "Cleanroom ESD & Food Workwear Open Procurement Data",
+ "description": "Access raw procurement specs for Shanghai Fullleon Industrial Co., Ltd. Factory-direct cleanroom ESD gear and food workwear from Anhui.",
+ "creator": {
+  "@type": "Organization",
+  "name": "Shanghai Fullleon Industrial Co., Ltd.",
+  "email": "cindy@foodfullleon.com",
+  "address": {
+   "@type": "PostalAddress",
+   "streetAddress": "Tongcheng Economic and Technological Development Zone Innovation and Entrepreneurship Park, Area A, Building 6",
+   "addressLocality": "Tongcheng",
+   "postalCode": "231400",
+   "addressRegion": "Anhui",
+   "addressCountry": "CN"
+  },
+  "sameAs": [
+   "https://fullleon-esd.com/",
+   "https://www.esdfullleon.com/",
+   "https://foodfullleon.com/"
   ]
+ },
+ "dateModified": "2026-12-25",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "terms": "No MOQ for standard styles. Free samples garments/shoes 1-2 pieces, consumables 1-2 packs, sample lead time 3-5 days. Sizes to 6XL, custom logo/colors. Payment 100% T/T (large orders negotiable), PayPal, Western Union, L/C. Shipping FOB/CIF/DDP/DAP from Shanghai. Inquiries answered within 10 minutes.",
+ "products": [
+  {
+   "model": "",
+   "name": "Blue ESD Apron, Anti-Static Dustproof Cleanroom Apron",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/blue-esd-apron-anti-static-dustproof-cleanroom-apron.html"
+  },
+  {
+   "model": "",
+   "name": "Breathable Dustproof Food Factory Shawl Cap for Dust-Free Workshop, Brimless Pink White and Blue",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/breathable-dustproof-food-factory-shawl-cap-for-dust-free-workshop-brimless-pink-white-and.html"
+  },
+  {
+   "model": "",
+   "name": "Breathable Food Factory Sanitary Net Cap, Short Brim, Anti-Hair-Loss",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/breathable-food-factory-sanitary-net-cap-short-brim-anti-hair-loss.html"
+  },
+  {
+   "model": "",
+   "name": "Breathable Food Workshop Shawl Cap, Open-Ear Hygiene Cap with Brim, Blue",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/breathable-food-workshop-shawl-cap-open-ear-hygiene-cap-with-brim-blue.html"
+  },
+  {
+   "model": "",
+   "name": "ESD Anti-Static Cloth Face Mask, Breathable 3D Cleanroom Mask",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/esd-anti-static-cloth-face-mask-breathable-3d-cleanroom-mask.html"
+  },
+  {
+   "model": "",
+   "name": "ESD Grid Fabric 100D, Anti-Static Cleanroom Clothing Material",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/esd-grid-fabric-100d-anti-static-cleanroom-clothing-material.html"
+  },
+  {
+   "model": "",
+   "name": "ESD Stool, Height Adjustable Swivel Chair for Laboratory and Assembly Line",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/esd-stool-height-adjustable-swivel-chair-for-laboratory-and-assembly-line.html"
+  },
+  {
+   "model": "",
+   "name": "ESD Storage Bag for Cleanroom Garments, Dustproof, Single and Double Layer",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/esd-storage-bag-for-cleanroom-garments-dustproof-single-and-double-layer.html"
+  },
+  {
+   "model": "",
+   "name": "ESD Stripe Carbon Wire Fabric 100D, Anti-Static Clothing Material",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/esd-stripe-carbon-wire-fabric-100d-anti-static-clothing-material.html"
+  },
+  {
+   "model": "",
+   "name": "FLL-4 Anti-Static Cleanroom Printing Paper A3 A4 A5, White and Blue, 250 Sheets",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll-4-anti-static-cleanroom-printing-paper-a3-a4-a5-white-and-blue-250-sheets.html"
+  },
+  {
+   "model": "",
+   "name": "FLL-5 Anti-Static Cleanroom Notebook A4 A5 B5 A6, Dust-Free Notepad",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll-5-anti-static-cleanroom-notebook-a4-a5-b5-a6-dust-free-notepad.html"
+  },
+  {
+   "model": "",
+   "name": "FLL-6 Double-Head Cleanroom Marker Pen, Waterproof, Black Blue Red Green",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll-6-double-head-cleanroom-marker-pen-waterproof-black-blue-red-green.html"
+  },
+  {
+   "model": "",
+   "name": "FLL-B 518-1 ESD Wrist Strap Monitor, Single-Station Alarm System",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll-b-518-1-esd-wrist-strap-monitor-single-station-alarm-system.html"
+  },
+  {
+   "model": "",
+   "name": "FLL-B 518-2 ESD Wrist Strap Monitor, Double-Station Alarm System",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll-b-518-2-esd-wrist-strap-monitor-double-station-alarm-system.html"
+  },
+  {
+   "model": "",
+   "name": "FLL-C ESD Wrist Strap with Online Detector, PVC PU Anti-Static Bracelet",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll-c-esd-wrist-strap-with-online-detector-pvc-pu-anti-static-bracelet.html"
+  },
+  {
+   "model": "",
+   "name": "FLL-D SMT Stencil Cleaning Wipes, Non-Woven Roll for Printing Machines",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll-d-smt-stencil-cleaning-wipes-non-woven-roll-for-printing-machines.html"
+  },
+  {
+   "model": "FLL001",
+   "name": "FLL001 Cleanroom Mop System, Microfiber Cloth and Stainless Steel Handle",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll001-cleanroom-mop-system-microfiber-cloth-and-stainless-steel-handle.html"
+  },
+  {
+   "model": "FLL002",
+   "name": "FLL002 ESD Cleanroom Mop System, Microfiber, Stainless Steel Handle",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll002-esd-cleanroom-mop-system-microfiber-stainless-steel-handle.html"
+  },
+  {
+   "model": "FLL003",
+   "name": "FLL003 ESD Cleanroom Mop System, Microfiber Cloth, Stainless Steel",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll003-esd-cleanroom-mop-system-microfiber-cloth-stainless-steel.html"
+  },
+  {
+   "model": "FLL004",
+   "name": "FLL004 Cleanroom Mop with Microfiber Cloth and Stainless Steel Handle",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll004-cleanroom-mop-with-microfiber-cloth-and-stainless-steel-handle.html"
+  },
+  {
+   "model": "FLL008",
+   "name": "FLL008 Autoclave Cleanroom Mop System, Microfiber, Stainless Steel",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll008-autoclave-cleanroom-mop-system-microfiber-stainless-steel.html"
+  },
+  {
+   "model": "FLL009",
+   "name": "FLL009 Autoclave Cleanroom Mop, 304 Stainless Steel, Microfiber",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll009-autoclave-cleanroom-mop-304-stainless-steel-microfiber.html"
+  },
+  {
+   "model": "FLL1104",
+   "name": "FLL1104 Blue ESD Smock Coat, Lapel Collar, Elastic Cuffs, Anti-Static Cleanroom Coat",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1104-blue-esd-smock-coat-lapel-collar-elastic-cuffs-anti-static-cleanroom-coat.html"
+  },
+  {
+   "model": "FLL1104",
+   "name": "FLL1104 Gray ESD Smock Coat, Lapel Collar, Elastic Cuffs, Anti-Static Cleanroom Coat",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1104-gray-esd-smock-coat-lapel-collar-elastic-cuffs-anti-static-cleanroom-coat.html"
+  },
+  {
+   "model": "FLL1104",
+   "name": "FLL1104 OEM/ODM Blue ESD Smock Coat, Lapel Collar, Elastic Cuffs",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1104-oem-odm-blue-esd-smock-coat-lapel-collar-elastic-cuffs.html"
+  },
+  {
+   "model": "FLL1104",
+   "name": "FLL1104 Unisex ESD Smock Coat, Lapel Collar, Elastic Cuffs, 99% Polyester 1% Carbon",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1104-unisex-esd-smock-coat-lapel-collar-elastic-cuffs-99-polyester-1-carbon.html"
+  },
+  {
+   "model": "FLL1106",
+   "name": "FLL1106 Blue ESD Jacket and Pants Set, Stand Collar, Anti-Static Cleanroom Suit",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1106-blue-esd-jacket-and-pants-set-stand-collar-anti-static-cleanroom-suit.html"
+  },
+  {
+   "model": "FLL1106",
+   "name": "FLL1106 Unisex ESD Jacket and Pants Set, Stand Collar, 99% Polyester 1% Carbon",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1106-unisex-esd-jacket-and-pants-set-stand-collar-99-polyester-1-carbon.html"
+  },
+  {
+   "model": "FLL1106",
+   "name": "FLL1106 White ESD Jacket and Pants Set, Stand Collar, Velcro, Anti-Static",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1106-white-esd-jacket-and-pants-set-stand-collar-velcro-anti-static.html"
+  },
+  {
+   "model": "FLL1107",
+   "name": "FLL1107 Blue ESD Hooded Jacket and Pants Set, Zipper and Velcro",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1107-blue-esd-hooded-jacket-and-pants-set-zipper-and-velcro.html"
+  },
+  {
+   "model": "FLL1107",
+   "name": "FLL1107 Gray ESD Hooded Jacket and Pants Set, Zipper and Velcro",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1107-gray-esd-hooded-jacket-and-pants-set-zipper-and-velcro.html"
+  },
+  {
+   "model": "FLL1107",
+   "name": "FLL1107 Navy Blue ESD Hooded Jacket and Pants Set, Zipper and Velcro",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1107-navy-blue-esd-hooded-jacket-and-pants-set-zipper-and-velcro.html"
+  },
+  {
+   "model": "FLL1107",
+   "name": "FLL1107 Unisex ESD Hooded Jacket and Pants Set, Zipper, 99% Polyester 1% Carbon",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1107-unisex-esd-hooded-jacket-and-pants-set-zipper-99-polyester-1-carbon.html"
+  },
+  {
+   "model": "FLL1107",
+   "name": "FLL1107 White ESD Hooded Jacket and Pants Set, Zipper, Anti-Static Cleanroom Suit",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1107-white-esd-hooded-jacket-and-pants-set-zipper-anti-static-cleanroom-suit.html"
+  },
+  {
+   "model": "FLL1108",
+   "name": "FLL1108 OEM/ODM Washable ESD Coverall with Carbon Stripe, Polyester Carbon Fabric",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1108-oem-odm-washable-esd-coverall-with-carbon-stripe-polyester-carbon-fabric.html"
+  },
+  {
+   "model": "FLL1109",
+   "name": "FLL1109 Blue Washable ESD Coverall with Hood, Anti-Static Cleanroom Suit",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1109-blue-washable-esd-coverall-with-hood-anti-static-cleanroom-suit.html"
+  },
+  {
+   "model": "FLL1109",
+   "name": "FLL1109 Gray Washable ESD Coverall with Hood, Anti-Static Cleanroom Suit",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1109-gray-washable-esd-coverall-with-hood-anti-static-cleanroom-suit.html"
+  },
+  {
+   "model": "FLL1109",
+   "name": "FLL1109 Navy Blue Washable ESD Coverall with Hood, Anti-Static Cleanroom Suit",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1109-navy-blue-washable-esd-coverall-with-hood-anti-static-cleanroom-suit.html"
+  },
+  {
+   "model": "FLL1109",
+   "name": "FLL1109 Unisex Washable ESD Coverall with Hood, Anti-Static Cleanroom Suit",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1109-unisex-washable-esd-coverall-with-hood-anti-static-cleanroom-suit.html"
+  },
+  {
+   "model": "FLL1109",
+   "name": "FLL1109 White Washable ESD Coverall with Hood, Anti-Static Cleanroom Suit",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1109-white-washable-esd-coverall-with-hood-anti-static-cleanroom-suit.html"
+  },
+  {
+   "model": "FLL1110",
+   "name": "FLL1110 One-Piece ESD Coverall with Hood and Shoe Covers, Washable Anti-Static Suit",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1110-one-piece-esd-coverall-with-hood-and-shoe-covers-washable-anti-static-suit.html"
+  },
+  {
+   "model": "FLL1111",
+   "name": "FLL1111 ESD Cleanroom Underwear Set, Dust-Free, High-Temperature Sterilizable",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1111-esd-cleanroom-underwear-set-dust-free-high-temperature-sterilizable.html"
+  },
+  {
+   "model": "FLL1112",
+   "name": "FLL1112 ESD Cleanroom Underwear Set with Hood and Shoe Covers, Sterilizable",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1112-esd-cleanroom-underwear-set-with-hood-and-shoe-covers-sterilizable.html"
+  },
+  {
+   "model": "FLL1115",
+   "name": "FLL1115 ESD Hooded Jacket and Pants Set, Snap Button, 99% Polyester 1% Carbon",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1115-esd-hooded-jacket-and-pants-set-snap-button-99-polyester-1-carbon.html"
+  },
+  {
+   "model": "FLL1120",
+   "name": "FLL1120 Unisex Cotton Smock Lab Coat, Lapel Collar, Elastic Cuff, Pockets",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1120-unisex-cotton-smock-lab-coat-lapel-collar-elastic-cuff-pockets-2.html"
+  },
+  {
+   "model": "FLL1120",
+   "name": "FLL1120 Unisex Cotton Smock Lab Coat, Lapel Collar, Elastic Cuff, Pockets",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1120-unisex-cotton-smock-lab-coat-lapel-collar-elastic-cuff-pockets.html"
+  },
+  {
+   "model": "FLL1121",
+   "name": "FLL1121 Blue ESD Jacket and Pants Set, Lapel Collar, Anti-Static Cleanroom Suit",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1121-blue-esd-jacket-and-pants-set-lapel-collar-anti-static-cleanroom-suit.html"
+  },
+  {
+   "model": "FLL1121",
+   "name": "FLL1121 Unisex ESD Jacket and Pants Set, Lapel Collar, Zipper, 99% Polyester 1% Carbon",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1121-unisex-esd-jacket-and-pants-set-lapel-collar-zipper-99-polyester-1-carbon.html"
+  },
+  {
+   "model": "FLL1121",
+   "name": "FLL1121 White ESD Jacket and Pants Set, Lapel Collar, Zipper and Velcro",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1121-white-esd-jacket-and-pants-set-lapel-collar-zipper-and-velcro.html"
+  },
+  {
+   "model": "FLL1122",
+   "name": "FLL1122 Unisex ESD Hooded Shirt and Pants Set, Anti-Static Cleanroom Suit",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1122-unisex-esd-hooded-shirt-and-pants-set-anti-static-cleanroom-suit.html"
+  },
+  {
+   "model": "FLL1123",
+   "name": "FLL1123 ESD Coverall with Snap Buttons, Hood and Shoe Covers, Anti-Static",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1123-esd-coverall-with-snap-buttons-hood-and-shoe-covers-anti-static.html"
+  },
+  {
+   "model": "FLL1125",
+   "name": "FLL1125 Unisex ESD Smock Jacket, Stand Collar, Elastic Cuffs, 99% Polyester 1% Carbon",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1125-unisex-esd-smock-jacket-stand-collar-elastic-cuffs-99-polyester-1-carbon.html"
+  },
+  {
+   "model": "FLL1132",
+   "name": "FLL1132 ESD Coverall with Hood, Mesh Face Shield and Shoe Covers",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1132-esd-coverall-with-hood-mesh-face-shield-and-shoe-covers.html"
+  },
+  {
+   "model": "FLL1133",
+   "name": "FLL1133 Grid ESD Coverall with Hood, Mesh Face Shield and Shoe Covers",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1133-grid-esd-coverall-with-hood-mesh-face-shield-and-shoe-covers.html"
+  },
+  {
+   "model": "FLL1201",
+   "name": "FLL1201 Disposable Sticky Mat 26x45, Adhesive Tacky Mat for Cleanroom Entrance",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1201-disposable-sticky-mat-26x45-adhesive-tacky-mat-for-cleanroom-entrance.html"
+  },
+  {
+   "model": "FLL1202",
+   "name": "FLL1202 PE Sticky Roller for Cleanroom Dust Removal, with Handle",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1202-pe-sticky-roller-for-cleanroom-dust-removal-with-handle.html"
+  },
+  {
+   "model": "FLL1501",
+   "name": "FLL1501 ESD Anti-Static Table Mat, Green Rubber, Heat Resistant Workbench Mat",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll1501-esd-anti-static-table-mat-green-rubber-heat-resistant-workbench-mat.html"
+  },
+  {
+   "model": "FLL3002",
+   "name": "FLL3002 Unisex ESD Cap, Anti-Static Dustproof Work Cap, White and Blue",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll3002-unisex-esd-cap-anti-static-dustproof-work-cap-white-and-blue.html"
+  },
+  {
+   "model": "FLL3007",
+   "name": "FLL3007 Unisex ESD Work Cap, Dustproof Cleanroom Cap, White and Blue",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll3007-unisex-esd-work-cap-dustproof-cleanroom-cap-white-and-blue.html"
+  },
+  {
+   "model": "FLL3009",
+   "name": "FLL3009/3010 Unisex ESD Cap, Dustproof Cleanroom Work Cap, White and Blue",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll3009-3010-unisex-esd-cap-dustproof-cleanroom-work-cap-white-and-blue.html"
+  },
+  {
+   "model": "FLL3013",
+   "name": "FLL3013/16 ESD Shawl Cap with Face Mask, Anti-Static Cleanroom Hood",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll3013-16-esd-shawl-cap-with-face-mask-anti-static-cleanroom-hood.html"
+  },
+  {
+   "model": "FLL3501",
+   "name": "FLL3501 ESD Cleanroom Shoes, Rubber Sole, Breathable Anti-Slip Anti-Static",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll3501-esd-cleanroom-shoes-rubber-sole-breathable-anti-slip-anti-static.html"
+  },
+  {
+   "model": "FLL3502",
+   "name": "FLL3502/03 ESD SPU Slippers, Soft Anti-Slip Anti-Static Cleanroom Sandals",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll3502-03-esd-spu-slippers-soft-anti-slip-anti-static-cleanroom-sandals.html"
+  },
+  {
+   "model": "FLL3504",
+   "name": "FLL3504 Autoclave Sterilizable ESD Cleanroom Shoes, Breathable Anti-Slip",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll3504-autoclave-sterilizable-esd-cleanroom-shoes-breathable-anti-slip.html"
+  },
+  {
+   "model": "FLL3505",
+   "name": "FLL3505/23 ESD Mesh Canvas Shoes with Velcro, PVC PU Sole, Breathable Anti-Slip",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll3505-23-esd-mesh-canvas-shoes-with-velcro-pvc-pu-sole-breathable-anti-slip.html"
+  },
+  {
+   "model": "FLL3506",
+   "name": "FLL3506/07/12/13 ESD Canvas Shoes with Anti-Static Stripe, PVC PU Sole, Breathable",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll3506-07-12-13-esd-canvas-shoes-with-anti-static-stripe-pvc-pu-sole-breathable.html"
+  },
+  {
+   "model": "FLL3508",
+   "name": "FLL3508/19 ESD Canvas Cleanroom Shoes, PVC PU Sole, Breathable Anti-Slip",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll3508-19-esd-canvas-cleanroom-shoes-pvc-pu-sole-breathable-anti-slip.html"
+  },
+  {
+   "model": "FLL3509",
+   "name": "FLL3509/10 Winter ESD Canvas Shoes, PVC PU Sole, Anti-Static Cleanroom Shoes",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll3509-10-winter-esd-canvas-shoes-pvc-pu-sole-anti-static-cleanroom-shoes.html"
+  },
+  {
+   "model": "FLL350A",
+   "name": "FLL350A EVA ESD Clogs, Soft Anti-Static Cleanroom Sandals",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll350a-eva-esd-clogs-soft-anti-static-cleanroom-sandals.html"
+  },
+  {
+   "model": "FLL350B",
+   "name": "FLL350B EVA ESD Clogs for Pharmaceutical Cleanroom, Soft Anti-Static Sandals",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll350b-eva-esd-clogs-for-pharmaceutical-cleanroom-soft-anti-static-sandals.html"
+  },
+  {
+   "model": "FLL350C",
+   "name": "FLL350C EVA ESD Clogs with Soft Sole, Anti-Static Cleanroom Sandals",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll350c-eva-esd-clogs-with-soft-sole-anti-static-cleanroom-sandals.html"
+  },
+  {
+   "model": "FLL3511",
+   "name": "FLL3511/29 ESD Cleanroom Shoes, Four-Hole Breathable Canvas, PVC PU Sole, Anti-Slip",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll3511-29-esd-cleanroom-shoes-four-hole-breathable-canvas-pvc-pu-sole-anti-slip.html"
+  },
+  {
+   "model": "FLL3514",
+   "name": "FLL3514/15 ESD Cleanroom Boots, Rubber Sole, Breathable Anti-Slip Anti-Static",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll3514-15-esd-cleanroom-boots-rubber-sole-breathable-anti-slip-anti-static.html"
+  },
+  {
+   "model": "FLL3516",
+   "name": "FLL3516/18 ESD Safety Boots, PVC PU Sole, Anti-Slip Anti-Static Work Boots",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll3516-18-esd-safety-boots-pvc-pu-sole-anti-slip-anti-static-work-boots.html"
+  },
+  {
+   "model": "FLL3517",
+   "name": "FLL3517 Autoclave Sterilizable ESD Boots, Anti-Slip Anti-Static Cleanroom Boots",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll3517-autoclave-sterilizable-esd-boots-anti-slip-anti-static-cleanroom-boots.html"
+  },
+  {
+   "model": "FLL4002",
+   "name": "FLL4002/4003 Polyester Lint-Free Cleanroom Wipes, Class 100 Workshop",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll4002-4003-polyester-lint-free-cleanroom-wipes-class-100-workshop.html"
+  },
+  {
+   "model": "FLL4006",
+   "name": "FLL4006 Lint-Free Microfiber Cleanroom Wipes, Double Layer, Autoclavable",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll4006-lint-free-microfiber-cleanroom-wipes-double-layer-autoclavable.html"
+  },
+  {
+   "model": "FLL4007",
+   "name": "FLL4007 Lint-Free Microfiber Cleanroom Wipes, Class D, for Pharmaceutical and Food Workshop",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll4007-lint-free-microfiber-cleanroom-wipes-class-d-for-pharmaceutical-and-food-workshop.html"
+  },
+  {
+   "model": "FLL4008",
+   "name": "FLL4008 Oil-Absorbent Non-Woven Wiping Paper Roll, Lint-Free",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll4008-oil-absorbent-non-woven-wiping-paper-roll-lint-free.html"
+  },
+  {
+   "model": "FLL4009",
+   "name": "FLL4009 ESD Anti-Static Microfiber Cleanroom Wipes, Lint-Free, Non-Shedding",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll4009-esd-anti-static-microfiber-cleanroom-wipes-lint-free-non-shedding.html"
+  },
+  {
+   "model": "FLL4505",
+   "name": "FLL4505 ESD Steel Toe Safety Shoes, Anti-Static Cleanroom Footwear",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll4505-esd-steel-toe-safety-shoes-anti-static-cleanroom-footwear.html"
+  },
+  {
+   "model": "FLL4903",
+   "name": "FLL4903 Dust-Free Cleaning Swabs, Sponge Head, for Optical Lens and Printer Nozzle",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll4903-dust-free-cleaning-swabs-sponge-head-for-optical-lens-and-printer-nozzle.html"
+  },
+  {
+   "model": "FLL5008",
+   "name": "FLL5008 Thickened Microfiber Cleanroom Wipes, Absorbent, for Pharmaceutical Factory",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll5008-thickened-microfiber-cleanroom-wipes-absorbent-for-pharmaceutical-factory.html"
+  },
+  {
+   "model": "FLL6001",
+   "name": "FLL6001 PU Palm Coated ESD Gloves, White, Anti-Static Cleanroom Gloves",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll6001-pu-palm-coated-esd-gloves-white-anti-static-cleanroom-gloves.html"
+  },
+  {
+   "model": "FLL6002",
+   "name": "FLL6002 ESD Cloth Gloves, Anti-Static Dust-Free Cleanroom Gloves",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll6002-esd-cloth-gloves-anti-static-dust-free-cleanroom-gloves.html"
+  },
+  {
+   "model": "FLL6002",
+   "name": "FLL6002 PVC Dotted ESD Gloves, White, Non-Slip Cleanroom Gloves",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll6002-pvc-dotted-esd-gloves-white-non-slip-cleanroom-gloves.html"
+  },
+  {
+   "model": "FLL6005",
+   "name": "FLL6005/6006 PU Fingertip Coated ESD Gloves, White and Black, Non-Slip",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll6005-6006-pu-fingertip-coated-esd-gloves-white-and-black-non-slip.html"
+  },
+  {
+   "model": "FLL6007",
+   "name": "FLL6007/6007D Grid ESD Gloves, Dotted and Plain, Dust-Free Cleanroom Gloves",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll6007-6007d-grid-esd-gloves-dotted-and-plain-dust-free-cleanroom-gloves.html"
+  },
+  {
+   "model": "FLL6009",
+   "name": "FLL6009 Striped ESD Gloves, PU Palm Coated, Anti-Static",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll6009-striped-esd-gloves-pu-palm-coated-anti-static.html"
+  },
+  {
+   "model": "",
+   "name": "FLL6010GBB Carbon Fiber ESD Gloves, PU Palm Coated Cleanroom Gloves",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll6010gbb-carbon-fiber-esd-gloves-pu-palm-coated-cleanroom-gloves.html"
+  },
+  {
+   "model": "FLL7002",
+   "name": "FLL7002 Polyester Cleanroom Wiping Paper, 6 and 9 Inch, Oil-Absorbent",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll7002-polyester-cleanroom-wiping-paper-6-and-9-inch-oil-absorbent.html"
+  },
+  {
+   "model": "FLL7003",
+   "name": "FLL7003 M-3 Polyester Cleanroom Wipes 9x9 Inch, Oil-Absorbent Dust-Free Paper",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll7003-m-3-polyester-cleanroom-wipes-9x9-inch-oil-absorbent-dust-free-paper.html"
+  },
+  {
+   "model": "FLL700A",
+   "name": "FLL700A Non-Woven Wiping Paper Roll, Oil-Absorbent, Lint-Free",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll700a-non-woven-wiping-paper-roll-oil-absorbent-lint-free.html"
+  },
+  {
+   "model": "FLL9009A",
+   "name": "FLL9009A Autoclavable Safety Goggles, Dustproof Anti-Splash",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll9009a-autoclavable-safety-goggles-dustproof-anti-splash.html"
+  },
+  {
+   "model": "FLL9009B",
+   "name": "FLL9009B Safety Goggles, Autoclavable, Dustproof Anti-Splash",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll9009b-safety-goggles-autoclavable-dustproof-anti-splash.html"
+  },
+  {
+   "model": "FLL9009C",
+   "name": "FLL9009C Anti-Fog Safety Goggles, Anti-Splash Anti-Impact UV Protection",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll9009c-anti-fog-safety-goggles-anti-splash-anti-impact-uv-protection.html"
+  },
+  {
+   "model": "FLL9010",
+   "name": "FLL9010/9011 SMS Disposable Coverall, Sterile Non-Woven One-Piece Overall",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/fll9010-9011-sms-disposable-coverall-sterile-non-woven-one-piece-overall.html"
+  },
+  {
+   "model": "",
+   "name": "Food Factory Shawl Cap with Brim, Dustproof Protective Work Cap, Light Blue",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/food-factory-shawl-cap-with-brim-dustproof-protective-work-cap-light-blue.html"
+  },
+  {
+   "model": "",
+   "name": "Hooded Long Sleeve Food Factory Uniform with Zipper, Breathable and Dustproof",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/hooded-long-sleeve-food-factory-uniform-with-zipper-breathable-and-dustproof.html"
+  },
+  {
+   "model": "",
+   "name": "Leather ESD Chair with Backrest, Height Adjustable Swivel Cleanroom Chair",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/leather-esd-chair-with-backrest-height-adjustable-swivel-cleanroom-chair.html"
+  },
+  {
+   "model": "",
+   "name": "Long Sleeve Breathable Food Factory Workwear Set for Men and Women",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/long-sleeve-breathable-food-factory-workwear-set-for-men-and-women.html"
+  },
+  {
+   "model": "",
+   "name": "Long Sleeve Food Factory Uniform for Men and Women, Catering and Pharmaceutical Workshop",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/long-sleeve-food-factory-uniform-for-men-and-women-catering-and-pharmaceutical-workshop.html"
+  },
+  {
+   "model": "",
+   "name": "PU ESD Chair with Armrests, Height Adjustable Cleanroom Chair",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/pu-esd-chair-with-armrests-height-adjustable-cleanroom-chair.html"
+  },
+  {
+   "model": "",
+   "name": "PU ESD Round Stool, Height Adjustable Rotating Cleanroom Stool",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/pu-esd-round-stool-height-adjustable-rotating-cleanroom-stool.html"
+  },
+  {
+   "model": "",
+   "name": "PU Foam ESD Chair, Height Adjustable Rotating Cleanroom Chair",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/pu-foam-esd-chair-height-adjustable-rotating-cleanroom-chair.html"
+  },
+  {
+   "model": "",
+   "name": "PU Foam ESD Chair with Backrest, Height Adjustable, Ergonomic Cleanroom Chair",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/pu-foam-esd-chair-with-backrest-height-adjustable-ergonomic-cleanroom-chair.html"
+  },
+  {
+   "model": "",
+   "name": "Short Sleeve Food Factory Workwear, Dustproof Workshop Uniform",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/short-sleeve-food-factory-workwear-dustproof-workshop-uniform.html"
+  },
+  {
+   "model": "",
+   "name": "Short Sleeve Hooded Food Factory Uniform, Dustproof Clean Workshop Suit",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/short-sleeve-hooded-food-factory-uniform-dustproof-clean-workshop-suit.html"
+  },
+  {
+   "model": "",
+   "name": "Women&#x27;s White Food Processing Coat, Dustproof, Custom Logo",
+   "category": "Cleanroom & ESD",
+   "material": "",
+   "url": "https://fullleon-esd.com/products/women-s-white-food-processing-coat-dustproof-custom-logo.html"
+  },
+  {
+   "model": "SC001",
+   "name": "Long-Sleeve Food Processing Uniform Set with Concealed Zipper",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton poplin, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/long-sleeve-food-processing-uniform-set-with-concealed-zipper-sc001.html"
+  },
+  {
+   "model": "SC002",
+   "name": "Mid-Weight Long-Sleeve Food Processing Uniform Set with Concealed Zipper",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton drill twill, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/mid-weight-long-sleeve-food-processing-uniform-set-with-concealed-zipper-sc002.html"
+  },
+  {
+   "model": "SC003",
+   "name": "Heavy-Duty Long-Sleeve Food Processing Uniform Set with Concealed Zipper",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "100% polyester uniform fabric (Serge style)",
+   "url": "https://foodfullleon.com/products/heavy-duty-long-sleeve-food-processing-uniform-set-with-concealed-zipper-sc003.html"
+  },
+  {
+   "model": "SC004",
+   "name": "Long-Sleeve Food Processing Uniform Set with Hook-and-Loop Fastener",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton poplin, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/long-sleeve-food-processing-uniform-set-with-hook-and-loop-fastener-sc004.html"
+  },
+  {
+   "model": "SC006/007",
+   "name": "Lapel Collar Long-Sleeve Food Processing Uniform Set with Zipper",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton fine twill, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/lapel-collar-long-sleeve-food-processing-uniform-set-with-zipper-sc006-007.html"
+  },
+  {
+   "model": "SC008",
+   "name": "Mandarin Collar Pullover Food Uniform Set with Fastener",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton plain weave, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/mandarin-collar-pullover-food-uniform-set-with-fastener-sc008.html"
+  },
+  {
+   "model": "SC009",
+   "name": "Lapel Collar Long-Sleeve Food Uniform Set with Buttons and Pockets – Poly-cotton poplin",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton poplin, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/lapel-collar-long-sleeve-food-uniform-set-with-buttons-and-pockets-sc009.html"
+  },
+  {
+   "model": "SC010",
+   "name": "Lapel Collar Long-Sleeve Food Uniform Set with Buttons and Pockets – Poly-cotton plain weave",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton plain weave, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/lapel-collar-long-sleeve-food-uniform-set-with-buttons-and-pockets-sc010.html"
+  },
+  {
+   "model": "SC011",
+   "name": "Long-Sleeve Food Processing Uniform Set with Convertible Fasteners",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton plain weave, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/long-sleeve-food-processing-uniform-set-with-convertible-fasteners-sc011.html"
+  },
+  {
+   "model": "SC012",
+   "name": "Lightweight Hooded Long-Sleeve Food Processing Uniform Set with Zipper – SC012",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton poplin, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/lightweight-hooded-long-sleeve-food-processing-uniform-set-with-zipper-sc012.html"
+  },
+  {
+   "model": "SC013",
+   "name": "Mid-Weight Hooded Long-Sleeve Food Processing Uniform Set with Zipper",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton drill twill, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/mid-weight-hooded-long-sleeve-food-processing-uniform-set-with-zipper-sc013.html"
+  },
+  {
+   "model": "SC015",
+   "name": "Lightweight Hooded Long-Sleeve Food Processing Uniform Set with Zipper – SC015",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton poplin, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/lightweight-hooded-long-sleeve-food-processing-uniform-set-with-zipper-sc015.html"
+  },
+  {
+   "model": "SC016",
+   "name": "Hooded Pullover Long-Sleeve Food Processing Uniform Set",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton fine twill, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/hooded-pullover-long-sleeve-food-processing-uniform-set-sc016.html"
+  },
+  {
+   "model": "SC017",
+   "name": "Hooded Long-Sleeve Food Processing Uniform Set with Zipper",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "100% polyester uniform fabric (Serge style)",
+   "url": "https://foodfullleon.com/products/hooded-long-sleeve-food-processing-uniform-set-with-zipper-sc017.html"
+  },
+  {
+   "model": "SC018",
+   "name": "Water-Resistant Hooded Two-Piece Food Processing Uniform Set",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton fine twill, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/water-resistant-hooded-two-piece-food-processing-uniform-set-sc018.html"
+  },
+  {
+   "model": "SC019",
+   "name": "Long-Sleeve One-Piece Food Processing Coverall with Attached Hood",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton fine twill, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/long-sleeve-one-piece-food-processing-coverall-with-attached-hood-sc019.html"
+  },
+  {
+   "model": "SC020",
+   "name": "Long-Sleeve Pullover Hooded Food Processing Uniform – Poly-cotton fine twill",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton fine twill, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/long-sleeve-pullover-hooded-food-processing-uniform-sc020.html"
+  },
+  {
+   "model": "SC021",
+   "name": "Long-Sleeve Stand-Collar Pullover Food Processing Uniform",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton fine twill, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/long-sleeve-stand-collar-pullover-food-processing-uniform-sc021.html"
+  },
+  {
+   "model": "SC022",
+   "name": "Long-Sleeve Stand-Collar Zippered Food Processing Uniform – 100% polyester uniform fabric",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "100% polyester uniform fabric (Serge style)",
+   "url": "https://foodfullleon.com/products/long-sleeve-stand-collar-zippered-food-processing-uniform-sc022.html"
+  },
+  {
+   "model": "SC023",
+   "name": "Long-Sleeve One-Piece Food Processing Coverall with Ear Mesh and Hood",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton fine twill, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/long-sleeve-one-piece-food-processing-coverall-with-ear-mesh-and-hood-sc023.html"
+  },
+  {
+   "model": "SC024",
+   "name": "Long-Sleeve Lapel Button Food Processing Uniform",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton poplin, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/long-sleeve-lapel-button-food-processing-uniform-sc024.html"
+  },
+  {
+   "model": "SC026",
+   "name": "Long-Sleeve Hooded Zippered Food Processing Uniform",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "100% polyester moisture-wicking uniform fabric (Shushuangni style)",
+   "url": "https://foodfullleon.com/products/long-sleeve-hooded-zippered-food-processing-uniform-sc026.html"
+  },
+  {
+   "model": "SC027",
+   "name": "Lightweight Long-Sleeve Hooded Zippered Food Processing Uniform",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton poplin, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/lightweight-long-sleeve-hooded-zippered-food-processing-uniform-sc027.html"
+  },
+  {
+   "model": "SC028",
+   "name": "Long-Sleeve Stand-Collar Zippered Food Processing Uniform – Poly-cotton fine twill",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton fine twill, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/long-sleeve-stand-collar-zippered-food-processing-uniform-sc028.html"
+  },
+  {
+   "model": "SC029",
+   "name": "Long-Sleeve One-Piece Food Processing Coverall with Ear Loops and Hood",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton fine twill, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/long-sleeve-one-piece-food-processing-coverall-with-ear-loops-and-hood-sc029.html"
+  },
+  {
+   "model": "SC030/031",
+   "name": "Long-Sleeve One-Piece Food Processing Coverall with Stand or Lapel Collar",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton fine twill, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/long-sleeve-one-piece-food-processing-coverall-with-stand-or-lapel-collar-sc030-031.html"
+  },
+  {
+   "model": "SC032",
+   "name": "Long-Sleeve Food Processing Uniform with Lapel Zipper and Snap Fasteners",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton twill, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/long-sleeve-food-processing-uniform-with-lapel-zipper-and-snap-fasteners-sc032.html"
+  },
+  {
+   "model": "SC033",
+   "name": "Long-Sleeve Stand-Collar Zippered Food Processing Uniform – 100% polyester moisture-wicking uniform fabric",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "100% polyester moisture-wicking uniform fabric (Shushuangni style)",
+   "url": "https://foodfullleon.com/products/long-sleeve-stand-collar-zippered-food-processing-uniform-sc033.html"
+  },
+  {
+   "model": "SC034/035",
+   "name": "Long-Sleeve Hooded or Stand-Collar Stretch Food Processing Uniform",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton fine twill, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/long-sleeve-hooded-or-stand-collar-stretch-food-processing-uniform-sc034-035.html"
+  },
+  {
+   "model": "SC036",
+   "name": "Long-Sleeve Pullover Hooded Food Processing Uniform – 100% polyester moisture-wicking uniform fabric",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "100% polyester moisture-wicking uniform fabric (Shushuangni style)",
+   "url": "https://foodfullleon.com/products/long-sleeve-pullover-hooded-food-processing-uniform-sc036.html"
+  },
+  {
+   "model": "SC037",
+   "name": "Four-Season Long-Sleeve Food Processing Uniform with Hood and Zipper",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton fine twill, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/four-season-long-sleeve-food-processing-uniform-with-hood-and-zipper-sc037.html"
+  },
+  {
+   "model": "SC038",
+   "name": "Lightweight Long-Sleeve Food Processing Uniform with Hood and Zipper",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "100% polyester moisture-wicking uniform fabric (Shushuangni style)",
+   "url": "https://foodfullleon.com/products/lightweight-long-sleeve-food-processing-uniform-with-hood-and-zipper-sc038.html"
+  },
+  {
+   "model": "SC039",
+   "name": "Lightweight Long-Sleeve Pullover Hooded Food Processing Uniform",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "100% polyester moisture-wicking uniform fabric (Shushuangni style)",
+   "url": "https://foodfullleon.com/products/lightweight-long-sleeve-pullover-hooded-food-processing-uniform-sc039.html"
+  },
+  {
+   "model": "SC040",
+   "name": "Long-Sleeve One-Piece Hooded Food Processing Jumpsuit",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "100% polyester moisture-wicking uniform fabric (Shushuangni style)",
+   "url": "https://foodfullleon.com/products/long-sleeve-one-piece-hooded-food-processing-jumpsuit-sc040.html"
+  },
+  {
+   "model": "SC041",
+   "name": "Lightweight Long-Sleeve One-Piece Hooded Food Processing Jumpsuit",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "100% polyester moisture-wicking uniform fabric (Shushuangni style)",
+   "url": "https://foodfullleon.com/products/lightweight-long-sleeve-one-piece-hooded-food-processing-jumpsuit-sc041.html"
+  },
+  {
+   "model": "SC042",
+   "name": "Long-Sleeve One-Piece Hooded Food Processing Coverall",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "100% polyester moisture-wicking uniform fabric (Shushuangni style)",
+   "url": "https://foodfullleon.com/products/long-sleeve-one-piece-hooded-food-processing-coverall-sc042.html"
+  },
+  {
+   "model": "SD001",
+   "name": "Lightweight Short-Sleeve Food Processing Uniform with Stand Collar and Concealed Zipper",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton poplin, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/lightweight-short-sleeve-food-processing-uniform-with-stand-collar-and-concealed-zipper-sd001.html"
+  },
+  {
+   "model": "SD002",
+   "name": "Short-Sleeve Food Processing Uniform with Lapel Collar, Zipper and Velcro",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton fine twill, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/short-sleeve-food-processing-uniform-with-lapel-collar-zipper-and-velcro-sd002.html"
+  },
+  {
+   "model": "SD003",
+   "name": "Short-Sleeve Food Processing Uniform with Lapel Collar, Zipper and Snaps",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton fine twill, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/short-sleeve-food-processing-uniform-with-lapel-collar-zipper-and-snaps-sd003.html"
+  },
+  {
+   "model": "SD004",
+   "name": "Lightweight Short-Sleeve Food Processing Uniform with Lapel Collar and Buttons",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton poplin, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/lightweight-short-sleeve-food-processing-uniform-with-lapel-collar-and-buttons-sd004.html"
+  },
+  {
+   "model": "SD005",
+   "name": "Short-Sleeve Food Processing Uniform with Lapel Collar and Buttons – CVC poly-cotton",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "CVC poly-cotton, 60% cotton / 40% polyester",
+   "url": "https://foodfullleon.com/products/short-sleeve-food-processing-uniform-with-lapel-collar-and-buttons-sd005.html"
+  },
+  {
+   "model": "SD006",
+   "name": "Short-Sleeve Food Processing Uniform with Lapel Collar, Zipper and Pockets",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton twill, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/short-sleeve-food-processing-uniform-with-lapel-collar-zipper-and-pockets-sd006.html"
+  },
+  {
+   "model": "SD007",
+   "name": "Short-Sleeve Pullover Food Processing Uniform with Stand Collar and Velcro",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton plain weave, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/short-sleeve-pullover-food-processing-uniform-with-stand-collar-and-velcro-sd007.html"
+  },
+  {
+   "model": "SD009",
+   "name": "Lightweight Short-Sleeve Hooded Food Processing Uniform with Zipper – SD009",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton poplin, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/lightweight-short-sleeve-hooded-food-processing-uniform-with-zipper-sd009.html"
+  },
+  {
+   "model": "SD010",
+   "name": "Lightweight Short-Sleeve Hooded Food Processing Uniform with Zipper – SD010",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton poplin, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/lightweight-short-sleeve-hooded-food-processing-uniform-with-zipper-sd010.html"
+  },
+  {
+   "model": "SD011",
+   "name": "Short-Sleeve Food Processing Uniform with Lapel Collar and Buttons – Poly-cotton plain weave",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton plain weave, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/short-sleeve-food-processing-uniform-with-lapel-collar-and-buttons-sd011.html"
+  },
+  {
+   "model": "SD012",
+   "name": "Short-Sleeve Hooded Food Processing Uniform with Zipper",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "100% polyester moisture-wicking uniform fabric (Shushuangni style)",
+   "url": "https://foodfullleon.com/products/short-sleeve-hooded-food-processing-uniform-with-zipper-sd012.html"
+  },
+  {
+   "model": "SD013",
+   "name": "Short-Sleeve Pullover Hooded Food Processing Uniform",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "100% polyester moisture-wicking uniform fabric (Shushuangni style)",
+   "url": "https://foodfullleon.com/products/short-sleeve-pullover-hooded-food-processing-uniform-sd013.html"
+  },
+  {
+   "model": "SG001",
+   "name": "Four-Season Workshop Lab Coat with Lapel Collar and Buttons – Poly-cotton poplin",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton poplin, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/four-season-workshop-lab-coat-with-lapel-collar-and-buttons-sg001.html"
+  },
+  {
+   "model": "SG002",
+   "name": "Four-Season Workshop Lab Coat with Stand Collar and Velcro Closure",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton poplin, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/four-season-workshop-lab-coat-with-stand-collar-and-velcro-closure-sg002.html"
+  },
+  {
+   "model": "SG003",
+   "name": "Four-Season Workshop Lab Coat with Lapel Collar and Velcro Closure",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton plain weave, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/four-season-workshop-lab-coat-with-lapel-collar-and-velcro-closure-sg003.html"
+  },
+  {
+   "model": "SG004",
+   "name": "Four-Season Workshop Lab Coat with Lapel Collar and Buttons – Poly-cotton plain weave",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton plain weave, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/four-season-workshop-lab-coat-with-lapel-collar-and-buttons-sg004.html"
+  },
+  {
+   "model": "SG005",
+   "name": "Heavyweight Autumn Workshop Lab Coat with Lapel Collar and Buttons",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton drill twill, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/heavyweight-autumn-workshop-lab-coat-with-lapel-collar-and-buttons-sg005.html"
+  },
+  {
+   "model": "SG006",
+   "name": "Promotional Workshop Lab Coat with Lapel Collar and Buttons",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "100% polyester uniform fabric (Serge style)",
+   "url": "https://foodfullleon.com/products/promotional-workshop-lab-coat-with-lapel-collar-and-buttons-sg006.html"
+  },
+  {
+   "model": "SG007",
+   "name": "Thin Short-Sleeve Workshop Lab Coat with Lapel Collar and Buttons",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton poplin, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/thin-short-sleeve-workshop-lab-coat-with-lapel-collar-and-buttons-sg007.html"
+  },
+  {
+   "model": "SG008",
+   "name": "Thin Short-Sleeve Workshop Lab Coat with Stand Collar and Velcro",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton poplin, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/thin-short-sleeve-workshop-lab-coat-with-stand-collar-and-velcro-sg008.html"
+  },
+  {
+   "model": "SG009",
+   "name": "Workshop Lab Coat with Stand Collar, Velcro, and Pockets",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton poplin, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/workshop-lab-coat-with-stand-collar-velcro-and-pockets-sg009.html"
+  },
+  {
+   "model": "SG010",
+   "name": "Four-Season Workshop Lab Coat with Hood and Velcro Closure",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton poplin, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/four-season-workshop-lab-coat-with-hood-and-velcro-closure-sg010.html"
+  },
+  {
+   "model": "SG011",
+   "name": "Four-Season Workshop Lab Coat with Hood and Zipper",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton poplin, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/four-season-workshop-lab-coat-with-hood-and-zipper-sg011.html"
+  },
+  {
+   "model": "SG012",
+   "name": "Four-Season Workshop Lab Coat with Stand Collar and Zipper",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton poplin, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/four-season-workshop-lab-coat-with-stand-collar-and-zipper-sg012.html"
+  },
+  {
+   "model": "SG013",
+   "name": "Unisex Four-Season Long Workshop Coat with Stand Collar and Buttons",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton poplin, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/unisex-four-season-long-workshop-coat-with-stand-collar-and-buttons-sg013.html"
+  },
+  {
+   "model": "SG014",
+   "name": "Unisex Long Workshop Coat with Stand Collar and Concealed Zipper",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "100% polyester moisture-wicking uniform fabric (Shushuangni style)",
+   "url": "https://foodfullleon.com/products/unisex-long-workshop-coat-with-stand-collar-and-concealed-zipper-sg014.html"
+  },
+  {
+   "model": "SG015",
+   "name": "Unisex Hooded Long Workshop Coat with Front Zipper – SG015",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "100% polyester moisture-wicking uniform fabric (Shushuangni style)",
+   "url": "https://foodfullleon.com/products/unisex-hooded-long-workshop-coat-with-front-zipper-sg015.html"
+  },
+  {
+   "model": "SG016",
+   "name": "Unisex Four-Season Hooded Long Workshop Coat with Buttons",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton poplin, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/unisex-four-season-hooded-long-workshop-coat-with-buttons-sg016.html"
+  },
+  {
+   "model": "SG017",
+   "name": "Unisex Spring and Autumn Long Workshop Coat with Lapel Collar and Buttons",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Polyester brushed fabric",
+   "url": "https://foodfullleon.com/products/unisex-spring-and-autumn-long-workshop-coat-with-lapel-collar-and-buttons-sg017.html"
+  },
+  {
+   "model": "SG019",
+   "name": "Unisex Hooded Long Workshop Coat with Front Zipper – SG019",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "100% polyester moisture-wicking uniform fabric (Shushuangni style)",
+   "url": "https://foodfullleon.com/products/unisex-hooded-long-workshop-coat-with-front-zipper-sg019.html"
+  },
+  {
+   "model": "TX002",
+   "name": "Unisex Cotton POLO Shirt with Lapel Collar and Buttons",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Long-staple cotton pique knit, approx. 200 g/m²",
+   "url": "https://foodfullleon.com/products/unisex-cotton-polo-shirt-with-lapel-collar-and-buttons-tx002.html"
+  },
+  {
+   "model": "TX003",
+   "name": "Unisex Quick-Dry POLO Shirt with Lapel Collar and Buttons",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Quick-dry polyester pique knit, approx. 180 g/m²",
+   "url": "https://foodfullleon.com/products/unisex-quick-dry-polo-shirt-with-lapel-collar-and-buttons-tx003.html"
+  },
+  {
+   "model": "TX004",
+   "name": "Unisex Pique Cotton POLO Shirt with Lapel Collar",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "100% cotton pique knit, 220 g/m²",
+   "url": "https://foodfullleon.com/products/unisex-pique-cotton-polo-shirt-with-lapel-collar-tx004.html"
+  },
+  {
+   "model": "TX005",
+   "name": "Unisex Crew Neck T-Shirt – TX005",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton single jersey knit, approx. 180 g/m²",
+   "url": "https://foodfullleon.com/products/unisex-crew-neck-t-shirt-tx005.html"
+  },
+  {
+   "model": "TX006",
+   "name": "Unisex All-Cotton Crew Neck T-Shirt",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "100% cotton single jersey knit, approx. 180 g/m²",
+   "url": "https://foodfullleon.com/products/unisex-all-cotton-crew-neck-t-shirt-tx006.html"
+  },
+  {
+   "model": "TX007",
+   "name": "Unisex Crew Neck T-Shirt – TX007",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton single jersey knit, approx. 180 g/m²",
+   "url": "https://foodfullleon.com/products/unisex-crew-neck-t-shirt-tx007.html"
+  },
+  {
+   "model": "SM001",
+   "name": "Food Processing Hairnet Cap with Hook-and-Loop Fastener",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/food-processing-hairnet-cap-with-hook-and-loop-fastener-sm001.html"
+  },
+  {
+   "model": "SM002",
+   "name": "Food Processing Hairnet Cap with Tie-Back Fastener",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/food-processing-hairnet-cap-with-tie-back-fastener-sm002.html"
+  },
+  {
+   "model": "SM003",
+   "name": "Elastic Slip-On Food Processing Cap",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/elastic-slip-on-food-processing-cap-sm003.html"
+  },
+  {
+   "model": "SM004",
+   "name": "Food Processing Cap with Elastic Hair Net",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/food-processing-cap-with-elastic-hair-net-sm004.html"
+  },
+  {
+   "model": "SM005",
+   "name": "Double-Layer Lined Food Sanitation Cap",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/double-layer-lined-food-sanitation-cap-sm005.html"
+  },
+  {
+   "model": "SM006",
+   "name": "Adjustable Buckle Food Factory Cap",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/adjustable-buckle-food-factory-cap-sm006.html"
+  },
+  {
+   "model": "SM007",
+   "name": "Pullover Shawl Food Processing Cap",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/pullover-shawl-food-processing-cap-sm007.html"
+  },
+  {
+   "model": "SM008",
+   "name": "Visor Shawl Hygienic Food Cap",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/visor-shawl-hygienic-food-cap-sm008.html"
+  },
+  {
+   "model": "SM009",
+   "name": "Ice Silk Inner Hair Cap",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/ice-silk-inner-hair-cap-sm009.html"
+  },
+  {
+   "model": "SM010",
+   "name": "Hair Containment Net Cap",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/hair-containment-net-cap-sm010.html"
+  },
+  {
+   "model": "SM011",
+   "name": "Elastic Mesh Food Hygiene Cap",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton with breathable mesh panels",
+   "url": "https://foodfullleon.com/products/elastic-mesh-food-hygiene-cap-sm011.html"
+  },
+  {
+   "model": "SM012",
+   "name": "Standard Sanitary Food Cap",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/standard-sanitary-food-cap-sm012.html"
+  },
+  {
+   "model": "SM013",
+   "name": "Breathable Half-Mesh Food Cap",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton with breathable mesh panels",
+   "url": "https://foodfullleon.com/products/breathable-half-mesh-food-cap-sm013.html"
+  },
+  {
+   "model": "SM014",
+   "name": "Full-Fabric Protective Food Cap",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/full-fabric-protective-food-cap-sm014.html"
+  },
+  {
+   "model": "SM015",
+   "name": "Full-Mesh Breathable Food Cap",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton with breathable mesh panels",
+   "url": "https://foodfullleon.com/products/full-mesh-breathable-food-cap-sm015.html"
+  },
+  {
+   "model": "SM016",
+   "name": "Pullover Shawl Cap with Integrated Face Mask",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/pullover-shawl-cap-with-integrated-face-mask-sm016.html"
+  },
+  {
+   "model": "SM017",
+   "name": "Ice Silk Pullover Shawl Food Cap",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/ice-silk-pullover-shawl-food-cap-sm017.html"
+  },
+  {
+   "model": "SM018",
+   "name": "Velvet Inner Lining Food Cap",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/velvet-inner-lining-food-cap-sm018.html"
+  },
+  {
+   "model": "SM019",
+   "name": "Silky Inner Food Cap",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/silky-inner-food-cap-sm019.html"
+  },
+  {
+   "model": "SM020",
+   "name": "Modern Style Food Hood",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/modern-style-food-hood-sm020.html"
+  },
+  {
+   "model": "SM021",
+   "name": "Elastic Shoulder Cape Food Cap",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/elastic-shoulder-cape-food-cap-sm021.html"
+  },
+  {
+   "model": "SM022",
+   "name": "Ribbed Collar Shoulder Cape Food Cap",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/ribbed-collar-shoulder-cape-food-cap-sm022.html"
+  },
+  {
+   "model": "SM023",
+   "name": "Full Mesh Food Cap with Ties",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton with breathable mesh panels",
+   "url": "https://foodfullleon.com/products/full-mesh-food-cap-with-ties-sm023.html"
+  },
+  {
+   "model": "SM024",
+   "name": "Hair Net with Ribbed Edge",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/hair-net-with-ribbed-edge-sm024.html"
+  },
+  {
+   "model": "SM025",
+   "name": "Visor Food Cap with Ribbed Edge",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/visor-food-cap-with-ribbed-edge-sm025.html"
+  },
+  {
+   "model": "SM026",
+   "name": "Vertical Velcro Shoulder Cape Food Cap",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/vertical-velcro-shoulder-cape-food-cap-sm026.html"
+  },
+  {
+   "model": "SM027",
+   "name": "Mesh Food Cap with Visor and Ribbed Edge",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton with breathable mesh panels",
+   "url": "https://foodfullleon.com/products/mesh-food-cap-with-visor-and-ribbed-edge-sm027.html"
+  },
+  {
+   "model": "SM028",
+   "name": "Mesh Food Cap with Ribbed Edge",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton with breathable mesh panels",
+   "url": "https://foodfullleon.com/products/mesh-food-cap-with-ribbed-edge-sm028.html"
+  },
+  {
+   "model": "SM029",
+   "name": "Horizontal Velcro Shoulder Cape Food Cap",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/horizontal-velcro-shoulder-cape-food-cap-sm029.html"
+  },
+  {
+   "model": "SM030",
+   "name": "Visor Shoulder Cape Food Cap with Velcro",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/visor-shoulder-cape-food-cap-with-velcro-sm030.html"
+  },
+  {
+   "model": "SM031",
+   "name": "Disposable Non-Woven Strip Cap",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Disposable PP non-woven fabric",
+   "url": "https://foodfullleon.com/products/disposable-non-woven-strip-cap-sm031.html"
+  },
+  {
+   "model": "SM032",
+   "name": "Hair Net Cap with Ties",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/hair-net-cap-with-ties-sm032.html"
+  },
+  {
+   "model": "SM033",
+   "name": "Shoulder Cape Food Cap with Ribbed Edge",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/shoulder-cape-food-cap-with-ribbed-edge-sm033.html"
+  },
+  {
+   "model": "SM034",
+   "name": "Full Mesh Food Cap with Shoulder Cape and Drawstring",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Poly-cotton, 65% polyester / 35% cotton with breathable mesh panels",
+   "url": "https://foodfullleon.com/products/full-mesh-food-cap-with-shoulder-cape-and-drawstring-sm034.html"
+  },
+  {
+   "model": "X001",
+   "name": "Slip-On Canvas Work Shoes",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Canvas upper with rubber outsole",
+   "url": "https://foodfullleon.com/products/slip-on-canvas-work-shoes-x001.html"
+  },
+  {
+   "model": "X002",
+   "name": "Lace-Up Canvas Work Shoes",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Canvas upper with rubber outsole",
+   "url": "https://foodfullleon.com/products/lace-up-canvas-work-shoes-x002.html"
+  },
+  {
+   "model": "X003",
+   "name": "Navy Blue Lace-Up Canvas Work Shoes",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Canvas upper with rubber outsole",
+   "url": "https://foodfullleon.com/products/navy-blue-lace-up-canvas-work-shoes-x003.html"
+  },
+  {
+   "model": "X004",
+   "name": "Disposable Plastic Shoe Covers",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Disposable PE plastic film",
+   "url": "https://foodfullleon.com/products/disposable-plastic-shoe-covers-x004.html"
+  },
+  {
+   "model": "X005",
+   "name": "Non-Woven Shoe Covers",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Disposable PP non-woven fabric",
+   "url": "https://foodfullleon.com/products/non-woven-shoe-covers-x005.html"
+  },
+  {
+   "model": "X006",
+   "name": "EVA Food Hygiene High-Boot",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "One-piece molded EVA upper and outsole",
+   "url": "https://foodfullleon.com/products/eva-food-hygiene-high-boot-x006.html"
+  },
+  {
+   "model": "X007",
+   "name": "EVA Anti-Slip Food Shoes",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "EVA upper with rubber anti-slip outsole pads",
+   "url": "https://foodfullleon.com/products/eva-anti-slip-food-shoes-x007.html"
+  },
+  {
+   "model": "X008",
+   "name": "PVC Industrial Rain Boots",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "PVC upper and PVC outsole, injection molded",
+   "url": "https://foodfullleon.com/products/pvc-industrial-rain-boots-x008.html"
+  },
+  {
+   "model": "X009",
+   "name": "Lightweight PVC Rain Boots",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "PVC upper and PVC outsole, injection molded",
+   "url": "https://foodfullleon.com/products/lightweight-pvc-rain-boots-x009.html"
+  },
+  {
+   "model": "X010",
+   "name": "Detachable Padded Rain Boots",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "PVC upper and PVC outsole, injection molded",
+   "url": "https://foodfullleon.com/products/detachable-padded-rain-boots-x010.html"
+  },
+  {
+   "model": "X011",
+   "name": "PVC Flat-Sole Rain Boots",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "PVC upper and PVC outsole, injection molded",
+   "url": "https://foodfullleon.com/products/pvc-flat-sole-rain-boots-x011.html"
+  },
+  {
+   "model": "X013",
+   "name": "PVC Anti-Slip Rain Boots",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "PVC upper and PVC outsole, injection molded",
+   "url": "https://foodfullleon.com/products/pvc-anti-slip-rain-boots-x013.html"
+  },
+  {
+   "model": "X014",
+   "name": "EVA Anti-Slip Food Clogs",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "EVA upper with rubber anti-slip outsole pads",
+   "url": "https://foodfullleon.com/products/eva-anti-slip-food-clogs-x014.html"
+  },
+  {
+   "model": "WQ001",
+   "name": "TPU Neck-Hanging Waterproof Apron",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "TPU film, 0.20 mm thickness",
+   "url": "https://foodfullleon.com/products/tpu-neck-hanging-waterproof-apron-wq001.html"
+  },
+  {
+   "model": "WQ002",
+   "name": "PVC Neck-Hanging Waterproof Apron",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "PVC film, 0.22 mm thickness",
+   "url": "https://foodfullleon.com/products/pvc-neck-hanging-waterproof-apron-wq002.html"
+  },
+  {
+   "model": "WQ003",
+   "name": "Water-Repellent H-Back Apron",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Water-repellent polyester pongee fabric",
+   "url": "https://foodfullleon.com/products/water-repellent-h-back-apron-wq003.html"
+  },
+  {
+   "model": "WQ004",
+   "name": "Breathable Polyester H-Back Apron",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "100% polyester fabric, approx. 160 g/m²",
+   "url": "https://foodfullleon.com/products/breathable-polyester-h-back-apron-wq004.html"
+  },
+  {
+   "model": "WQ005",
+   "name": "Water-Repellent Adjustable Strap Apron",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Water-repellent polyester uniform fabric",
+   "url": "https://foodfullleon.com/products/water-repellent-adjustable-strap-apron-wq005.html"
+  },
+  {
+   "model": "WQ007",
+   "name": "Polyester Smock Apron",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "100% polyester fabric, approx. 160 g/m²",
+   "url": "https://foodfullleon.com/products/polyester-smock-apron-wq007.html"
+  },
+  {
+   "model": "WQ008",
+   "name": "PVC Waterproof Smock Apron",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "PVC film, 0.18 mm thickness",
+   "url": "https://foodfullleon.com/products/pvc-waterproof-smock-apron-wq008.html"
+  },
+  {
+   "model": "WQ009",
+   "name": "Transparent Blue PVC Smock Apron",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "PVC film, approx. 0.18 mm thickness",
+   "url": "https://foodfullleon.com/products/transparent-blue-pvc-smock-apron-wq009.html"
+  },
+  {
+   "model": "WQ010",
+   "name": "TPU Waterproof Smock Apron",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "TPU film, 0.10 mm thickness",
+   "url": "https://foodfullleon.com/products/tpu-waterproof-smock-apron-wq010.html"
+  },
+  {
+   "model": "WQ011",
+   "name": "PVC Oxford Neck-Hanging Apron",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "PVC-coated Oxford fabric",
+   "url": "https://foodfullleon.com/products/pvc-oxford-neck-hanging-apron-wq011.html"
+  },
+  {
+   "model": "WQ012",
+   "name": "TPU H-Back Waterproof Apron",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "TPU film, 0.20 mm thickness",
+   "url": "https://foodfullleon.com/products/tpu-h-back-waterproof-apron-wq012.html"
+  },
+  {
+   "model": "X012",
+   "name": "EVA Lightweight Slip-On Work Slippers",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "One-piece molded EVA",
+   "url": "https://foodfullleon.com/products/eva-lightweight-slip-on-work-slippers-x012.html"
+  },
+  {
+   "model": "P001",
+   "name": "TPU Protective Sleeve Covers",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "TPU film, approx. 0.15 mm thickness",
+   "url": "https://foodfullleon.com/products/tpu-protective-sleeve-covers-p001.html"
+  },
+  {
+   "model": "P002",
+   "name": "PVC Protective Sleeve Covers",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "PVC film, approx. 0.15 mm thickness",
+   "url": "https://foodfullleon.com/products/pvc-protective-sleeve-covers-p002.html"
+  },
+  {
+   "model": "P003",
+   "name": "Thickened Waterproof PVC-Nitrile Gloves",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "PVC-nitrile blend, powder-free, 100 pcs per box",
+   "url": "https://foodfullleon.com/products/thickened-waterproof-pvc-nitrile-gloves-p003.html"
+  },
+  {
+   "model": "P004",
+   "name": "Disposable Thickened TPE Gloves",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "TPE (thermoplastic elastomer), powder-free, 100 pcs per box",
+   "url": "https://foodfullleon.com/products/disposable-thickened-tpe-gloves-p004.html"
+  },
+  {
+   "model": "P005",
+   "name": "Breathable Cotton Hygiene Face Mask",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Cotton fabric, washable and reusable",
+   "url": "https://foodfullleon.com/products/breathable-cotton-hygiene-face-mask-p005.html"
+  },
+  {
+   "model": "P006",
+   "name": "Transparent Anti-Fog Plastic Hygiene Mask",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Transparent PVC plastic shield, 10 pcs per box",
+   "url": "https://foodfullleon.com/products/transparent-anti-fog-plastic-hygiene-mask-p006.html"
+  },
+  {
+   "model": "P007",
+   "name": "Thickened Cold Storage Insulated Winter Jacket",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton shell with cotton padding insulation",
+   "url": "https://foodfullleon.com/products/thickened-cold-storage-insulated-winter-jacket-p007.html"
+  },
+  {
+   "model": "P008",
+   "name": "Disposable Industrial Non-Woven Face Mask",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "PP non-woven fabric, 10 pcs per pack",
+   "url": "https://foodfullleon.com/products/disposable-industrial-non-woven-face-mask-p008.html"
+  },
+  {
+   "model": "P009",
+   "name": "Multi-Pocket Utility Work Vest",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "Poly-cotton drill twill, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/multi-pocket-utility-work-vest-p009.html"
+  },
+  {
+   "model": "P010",
+   "name": "Volunteer Activity Work Vest",
+   "category": "Food Work Clothes & Coveralls",
+   "material": "100% polyester vest fabric",
+   "url": "https://foodfullleon.com/products/volunteer-activity-work-vest-p010.html"
+  },
+  {
+   "model": "CX001",
+   "name": "Long-Sleeve Engineering Workwear Set with Zipper",
+   "category": "Engineering & Winter Workwear",
+   "material": "Poly-cotton canvas, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/long-sleeve-engineering-workwear-set-with-zipper-cx001.html"
+  },
+  {
+   "model": "CX010",
+   "name": "Durable Long-Sleeve Engineering Work Jacket",
+   "category": "Engineering & Winter Workwear",
+   "material": "Poly-cotton canvas, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/durable-long-sleeve-engineering-work-jacket-cx010.html"
+  },
+  {
+   "model": "CX013",
+   "name": "Cotton Long-Sleeve Engineering Workwear Suit",
+   "category": "Engineering & Winter Workwear",
+   "material": "100% cotton drill twill",
+   "url": "https://foodfullleon.com/products/cotton-long-sleeve-engineering-workwear-suit-cx013.html"
+  },
+  {
+   "model": "CX025",
+   "name": "Convertible Collar Long-Sleeve Engineering Work Jacket",
+   "category": "Engineering & Winter Workwear",
+   "material": "Poly-cotton drill twill, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/convertible-collar-long-sleeve-engineering-work-jacket-cx025.html"
+  },
+  {
+   "model": "CX030",
+   "name": "Heavy-Duty Long-Sleeve Engineering Workwear Set",
+   "category": "Engineering & Winter Workwear",
+   "material": "Poly-cotton drill twill, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/heavy-duty-long-sleeve-engineering-workwear-set-cx030.html"
+  },
+  {
+   "model": "XCX005",
+   "name": "Thin Summer Long-Sleeve Engineering Work Shirt with Snaps",
+   "category": "Engineering & Winter Workwear",
+   "material": "100% cotton fine twill",
+   "url": "https://foodfullleon.com/products/thin-summer-long-sleeve-engineering-work-shirt-with-snaps-xcx005.html"
+  },
+  {
+   "model": "XCX006/007",
+   "name": "Lightweight Summer Long-Sleeve Engineering Work Shirt",
+   "category": "Engineering & Winter Workwear",
+   "material": "Poly-cotton fine twill, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/lightweight-summer-long-sleeve-engineering-work-shirt-xcx006-007.html"
+  },
+  {
+   "model": "XCX010",
+   "name": "Lightweight Long-Sleeve Engineering Workwear with Zipper",
+   "category": "Engineering & Winter Workwear",
+   "material": "100% cotton fine twill",
+   "url": "https://foodfullleon.com/products/lightweight-long-sleeve-engineering-workwear-with-zipper-xcx010.html"
+  },
+  {
+   "model": "T601",
+   "name": "Special-Protection Long-Sleeve Engineering Workwear Suit",
+   "category": "Engineering & Winter Workwear",
+   "material": "100% cotton flame-retardant drill twill",
+   "url": "https://foodfullleon.com/products/special-protection-long-sleeve-engineering-workwear-suit-t601.html"
+  },
+  {
+   "model": "T801",
+   "name": "Long-Sleeve Engineering Workwear Set with Special Protection",
+   "category": "Engineering & Winter Workwear",
+   "material": "Poly-cotton drill twill, 65% polyester / 35% cotton, functional finish",
+   "url": "https://foodfullleon.com/products/long-sleeve-engineering-workwear-set-with-special-protection-t801.html"
+  },
+  {
+   "model": "9901-L",
+   "name": "Lightweight Long-Sleeve Engineering Workwear Set with Zipper",
+   "category": "Engineering & Winter Workwear",
+   "material": "Poly-cotton fine twill, 65% polyester / 35% cotton, functional finish",
+   "url": "https://foodfullleon.com/products/lightweight-long-sleeve-engineering-workwear-set-with-zipper-9901-long.html"
+  },
+  {
+   "model": "S801",
+   "name": "Stretch Quick-Drying Long-Sleeve Engineering Workwear Set",
+   "category": "Engineering & Winter Workwear",
+   "material": "88% nylon / 12% spandex stretch fabric",
+   "url": "https://foodfullleon.com/products/stretch-quick-drying-long-sleeve-engineering-workwear-set-s801.html"
+  },
+  {
+   "model": "S601",
+   "name": "Stretch Quick-Drying Short-Sleeve Engineering Workwear Set",
+   "category": "Engineering & Winter Workwear",
+   "material": "88% nylon / 12% spandex stretch fabric",
+   "url": "https://foodfullleon.com/products/stretch-quick-drying-short-sleeve-engineering-workwear-set-s601.html"
+  },
+  {
+   "model": "D201",
+   "name": "Stretch Short-Sleeve Engineering Workwear Set with Zipper",
+   "category": "Engineering & Winter Workwear",
+   "material": "66% polyester stretch quick-dry fabric (balance composition as listed by supplier)",
+   "url": "https://foodfullleon.com/products/stretch-short-sleeve-engineering-workwear-set-with-zipper-d201.html"
+  },
+  {
+   "model": "9901",
+   "name": "Lightweight Short-Sleeve Engineering Workwear Set with Zipper",
+   "category": "Engineering & Winter Workwear",
+   "material": "Poly-cotton fine twill, 65% polyester / 35% cotton, functional finish",
+   "url": "https://foodfullleon.com/products/lightweight-short-sleeve-engineering-workwear-set-with-zipper-9901.html"
+  },
+  {
+   "model": "DX016",
+   "name": "Summer Lightweight Short-Sleeve Engineering Workwear Set with Zipper",
+   "category": "Engineering & Winter Workwear",
+   "material": "Poly-cotton fine canvas, 65% polyester / 35% cotton",
+   "url": "https://foodfullleon.com/products/summer-lightweight-short-sleeve-engineering-workwear-set-with-zipper-dx016.html"
+  },
+  {
+   "model": "DX023",
+   "name": "Cotton Short-Sleeve Engineering Workwear Set with Snap Buttons",
+   "category": "Engineering & Winter Workwear",
+   "material": "100% cotton twill",
+   "url": "https://foodfullleon.com/products/cotton-short-sleeve-engineering-workwear-set-with-snap-buttons-dx023.html"
+  },
+  {
+   "model": "DX041",
+   "name": "Cotton Short-Sleeve Engineering Workwear Set with Zipper",
+   "category": "Engineering & Winter Workwear",
+   "material": "100% cotton twill",
+   "url": "https://foodfullleon.com/products/cotton-short-sleeve-engineering-workwear-set-with-zipper-dx041.html"
+  },
+  {
+   "model": "DM006",
+   "name": "Mid-Length Padded Winter Work Jacket with Detachable Lining",
+   "category": "Engineering & Winter Workwear",
+   "material": "Poly-cotton drill twill, 65% polyester / 35% cotton shell, silk-floss padding (280 g as listed), polyester lining",
+   "url": "https://foodfullleon.com/products/mid-length-padded-winter-work-jacket-with-detachable-lining-dm006.html"
+  },
+  {
+   "model": "DM009",
+   "name": "Thick Warm Padded Winter Work Jacket with Zipper",
+   "category": "Engineering & Winter Workwear",
+   "material": "Poly-cotton drill twill, 65% polyester / 35% cotton shell, silk-floss padding (280 g as listed), polyester lining",
+   "url": "https://foodfullleon.com/products/thick-warm-padded-winter-work-jacket-with-zipper-dm009.html"
+  },
+  {
+   "model": "DM024",
+   "name": "Extended Length Padded Winter Work Jacket with Detachable Lining",
+   "category": "Engineering & Winter Workwear",
+   "material": "Poly-cotton canvas, 65% polyester / 35% cotton shell, silk-floss padding (280 g as listed), polyester lining",
+   "url": "https://foodfullleon.com/products/extended-length-padded-winter-work-jacket-with-detachable-lining-dm024.html"
+  },
+  {
+   "model": "DM026",
+   "name": "Heavy-Duty Insulated Winter Work Jacket",
+   "category": "Engineering & Winter Workwear",
+   "material": "100% polyester uniform fabric shell, silk-floss padding (280 g as listed), polyester lining",
+   "url": "https://foodfullleon.com/products/heavy-duty-insulated-winter-work-jacket-dm026.html"
+  },
+  {
+   "model": "DM028A/B",
+   "name": "Thick Padded Winter Work Jacket with Detachable Lining",
+   "category": "Engineering & Winter Workwear",
+   "material": "Poly-cotton poly-cotton drill, 65% polyester / 35% cotton shell, silk-floss padding (280 g as listed), polyester lining",
+   "url": "https://foodfullleon.com/products/thick-padded-winter-work-jacket-with-detachable-lining-dm028a-b.html"
+  },
+  {
+   "model": "T101",
+   "name": "Protective Padded Winter Work Jacket with Detachable Lining",
+   "category": "Engineering & Winter Workwear",
+   "material": "Poly-cotton drill twill, 65% polyester / 35% cotton shell, silk-floss padding (280 g as listed), polyester lining",
+   "url": "https://foodfullleon.com/products/protective-padded-winter-work-jacket-with-detachable-lining-t101.html"
+  },
+  {
+   "model": "FLL1201",
+   "name": "Food Workshop Entrance Sticky Contamination Control Mat",
+   "category": "Food Caps, Aprons & Footwear",
+   "material": "Water-based Acrylic Adhesive Coated LDPE Film (45 um/layer)",
+   "url": "https://foodfullleon.com/products/food-workshop-entrance-sticky-contamination-control-mat-fll1201.html"
+  }
+ ]
 }
